@@ -10,3 +10,5 @@ RUN apt-get update && apt-get install -y ca-certificates curl \
  && apt-get update \
  && apt-get install -y docker-ce-cli docker-buildx-plugin \
  && rm -rf /var/lib/apt/lists/*
+
+USER jenkins
